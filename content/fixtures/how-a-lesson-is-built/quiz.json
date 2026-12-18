@@ -1,0 +1,160 @@
+{
+  "questions": [
+    {
+      "id": "section-count",
+      "type": "single-choice",
+      "prompt": "How many sections does every lesson contain?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "Seven",
+          "correct": false
+        },
+        {
+          "id": "o2",
+          "text": "Nine",
+          "correct": true
+        },
+        {
+          "id": "o3",
+          "text": "It depends on the subject",
+          "correct": false
+        }
+      ],
+      "explanation": "Every lesson has the same nine sections in the same order, so you always know where to find an explanation, an example or the exercise.",
+      "claim": "convention"
+    },
+    {
+      "id": "section-order",
+      "type": "single-choice",
+      "prompt": "Which section comes directly after Examples?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "Common mistakes",
+          "correct": false
+        },
+        {
+          "id": "o2",
+          "text": "In practice",
+          "correct": true
+        },
+        {
+          "id": "o3",
+          "text": "Exercise",
+          "correct": false
+        }
+      ],
+      "explanation": "After seeing a concept in examples, In practice shows how professionals use it in real situations; common mistakes follow.",
+      "claim": "convention"
+    },
+    {
+      "id": "claim-convention",
+      "type": "single-choice",
+      "prompt": "“Body text is usually set at 45–75 characters per line.” Which claim type fits best?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "Principle",
+          "correct": false
+        },
+        {
+          "id": "o2",
+          "text": "Convention",
+          "correct": true
+        },
+        {
+          "id": "o3",
+          "text": "Preference",
+          "correct": false
+        }
+      ],
+      "explanation": "It is an industry norm with good reasons behind it, but it depends on context: narrow columns and display text work differently. That makes it a convention.",
+      "claim": "convention"
+    },
+    {
+      "id": "claim-principle",
+      "type": "single-choice",
+      "prompt": "“Elements placed close together are read as a group.” Which claim type fits best?",
+      "options": [
+        {
+          "id": "o1",
+          "text": "Principle",
+          "correct": true
+        },
+        {
+          "id": "o2",
+          "text": "Convention",
+          "correct": false
+        },
+        {
+          "id": "o3",
+          "text": "Preference",
+          "correct": false
+        }
+      ],
+      "explanation": "Grouping by proximity is a well-established perceptual effect, observed across contexts. It is labelled a principle.",
+      "claim": "principle"
+    },
+    {
+      "id": "stronger-hierarchy",
+      "type": "visual-choice",
+      "prompt": "Which specimen builds hierarchy the way this school recommends?",
+      "options": [
+        {
+          "id": "a",
+          "figure": "hierarchy-boxes",
+          "label": "Specimen A",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "figure": "hierarchy-type",
+          "label": "Specimen B",
+          "correct": true
+        }
+      ],
+      "explanation": "Specimen B separates levels with size, weight and space alone. Specimen A needs boxes and fills to say the same thing, which adds noise without adding meaning.",
+      "claim": "preference"
+    },
+    {
+      "id": "labelled-claim",
+      "type": "visual-choice",
+      "prompt": "Which specimen states a design rule honestly?",
+      "options": [
+        {
+          "id": "a",
+          "figure": "claim-unlabelled",
+          "label": "Specimen A",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "figure": "claim-labelled",
+          "label": "Specimen B",
+          "correct": true
+        }
+      ],
+      "explanation": "Specimen B says how certain the statement is and that it depends on context. Specimen A presents a convention as a law.",
+      "claim": "principle"
+    },
+    {
+      "id": "checker-accuracy",
+      "type": "true-false-why",
+      "prompt": "True or false?",
+      "statement": "The automatic content check can confirm that a lesson’s facts are accurate.",
+      "answer": false,
+      "explanation": "The check counts and validates structure: sections, specimens, questions, links. Only a human review against the listed references can judge whether the content is right.",
+      "claim": "principle"
+    },
+    {
+      "id": "seen-learned",
+      "type": "true-false-why",
+      "prompt": "True or false?",
+      "statement": "When a section is marked as seen, you have learned it.",
+      "answer": false,
+      "explanation": "Seen only records that the section was on screen. Understanding is tested by questions and exercises, never inferred from scrolling.",
+      "claim": "principle"
+    }
+  ]
+}

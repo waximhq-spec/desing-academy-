@@ -1,0 +1,51 @@
+[
+  {
+    "id": "anatomy-explorer",
+    "name": "Anatomy Explorer",
+    "subject": "typography",
+    "purpose": "Labelled letterforms with toggleable metric lines.",
+    "arrives": "M4"
+  },
+  {
+    "id": "classification-sorter",
+    "name": "Classification Sorter",
+    "subject": "typography",
+    "purpose": "Compare and sort specimens by their structural features.",
+    "arrives": "M4"
+  },
+  {
+    "id": "weight-axis-explorer",
+    "name": "Weight and Axis Explorer",
+    "subject": "typography",
+    "purpose": "Variable font axes, and how a family is built.",
+    "arrives": "M4"
+  },
+  {
+    "id": "kerning-workbench",
+    "name": "Kerning Workbench",
+    "subject": "typography",
+    "purpose": "Adjust letter pairs and compare with the font’s built-in kerning.",
+    "arrives": "M4"
+  },
+  {
+    "id": "tracking-leading-lab",
+    "name": "Tracking and Leading Lab",
+    "subject": "typography",
+    "purpose": "Size, tracking and line height across text roles.",
+    "arrives": "M4"
+  },
+  {
+    "id": "measure-rag-lab",
+    "name": "Measure and Rag Lab",
+    "subject": "typography",
+    "purpose": "Column width, alignment and live characters per line.",
+    "arrives": "M4"
+  },
+  {
+    "id": "legibility-tester",
+    "name": "Legibility Tester",
+    "subject": "typography",
+    "purpose": "Size, x-height, weight, contrast and ambiguous letterforms.",
+    "arrives": "M4"
+  }
+]

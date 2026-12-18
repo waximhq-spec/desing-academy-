@@ -1,0 +1,34 @@
+{
+  "id": "academy.fixtures.how-a-lesson-is-built",
+  "slug": "how-a-lesson-is-built",
+  "title": "How a Lesson Is Built",
+  "summary": "The nine-part structure every Design Academy lesson follows, and why each part is there.",
+  "objectives": [
+    "Name the nine sections of a lesson and the job each one does",
+    "Explain why design claims are labelled as principles, conventions or preferences",
+    "Recognise what the content check enforces and what only a human reviewer can judge"
+  ],
+  "level": "foundation",
+  "estimatedMinutes": 15,
+  "skills": ["academy.authoring.lesson-structure"],
+  "prerequisites": [],
+  "lab": {
+    "id": "measure-rag-lab",
+    "preset": "fixture-demo",
+    "arrives": "M4"
+  },
+  "references": [
+    {
+      "author": "Design Academy",
+      "title": "CURRICULUM.md — Lesson Quality Standard",
+      "note": "The source of every minimum shown in this template"
+    }
+  ],
+  "status": "draft",
+  "version": 1,
+  "review": {
+    "approvedOn": null,
+    "approvedVersion": null,
+    "notes": ["Test fixture: never published as a curriculum lesson."]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "id": "typography",
+  "intro": "Typography is the first subject because every other discipline in this school is built on it. Hierarchy, layout, branding and interfaces all depend on setting type well. The subject moves from the vocabulary and anatomy of letters, through spacing and setting, to systems of hierarchy and type in context.",
+  "modules": [
+    {
+      "id": "foundations",
+      "title": "Typography Foundations",
+      "level": "foundation",
+      "summary": "The language, anatomy, classification and setting of type: everything needed to look at a line of text and explain what you see.",
+      "status": "active",
+      "lessons": [
+        {
+          "slug": "language-of-type",
+          "title": "The Language of Type",
+          "plannedFor": "M2"
+        },
+        {
+          "slug": "anatomy-of-letterforms",
+          "title": "Anatomy of Letterforms",
+          "plannedFor": "M3"
+        },
+        {
+          "slug": "classifying-typefaces",
+          "title": "Classifying Typefaces",
+          "plannedFor": "M3"
+        },
+        {
+          "slug": "families-weights-styles",
+          "title": "Families, Weights and Styles",
+          "plannedFor": "M3"
+        },
+        {
+          "slug": "kerning-tracking-letter-spacing",
+          "title": "Kerning, Tracking and Letter-spacing",
+          "plannedFor": "M3"
+        },
+        {
+          "slug": "leading-and-line-height",
+          "title": "Leading and Line Height",
+          "plannedFor": "M3"
+        },
+        {
+          "slug": "line-length-alignment-rag",
+          "title": "Line Length, Alignment and Rag",
+          "plannedFor": "M3"
+        },
+        {
+          "slug": "readability-vs-legibility",
+          "title": "Readability vs Legibility",
+          "plannedFor": "M3"
+        }
+      ]
+    },
+    {
+      "id": "hierarchy-and-pairing",
+      "title": "Hierarchy and Pairing",
+      "level": "intermediate",
+      "summary": "Building clear typographic hierarchy and combining typefaces with intent.",
+      "status": "planned",
+      "plannedFor": "After the MVP",
+      "lessons": [
+        {
+          "slug": "typographic-hierarchy",
+          "title": "Typographic Hierarchy",
+          "plannedFor": "After the MVP"
+        },
+        {
+          "slug": "type-scales",
+          "title": "Type Scales",
+          "plannedFor": "After the MVP"
+        },
+        {
+          "slug": "font-pairing",
+          "title": "Font Pairing",
+          "plannedFor": "After the MVP"
+        },
+        {
+          "slug": "emphasis-without-clutter",
+          "title": "Emphasis without Clutter",
+          "plannedFor": "After the MVP"
+        }
+      ]
+    },
+    {
+      "id": "detail-and-refinement",
+      "title": "Detail and Refinement",
+      "level": "intermediate",
+      "summary": "The small corrections that separate professional setting from default setting.",
+      "status": "planned",
+      "plannedFor": "After the MVP",
+      "lessons": [
+        {
+          "slug": "optical-alignment",
+          "title": "Optical Alignment",
+          "plannedFor": "After the MVP"
+        },
+        {
+          "slug": "numerals-punctuation-special-characters",
+          "title": "Numerals, Punctuation and Special Characters",
+          "plannedFor": "After the MVP"
+        },
+        {
+          "slug": "hyphenation-and-justification",
+          "title": "Hyphenation and Justification",
+          "plannedFor": "After the MVP"
+        }
+      ]
+    },
+    {
+      "id": "typography-in-context",
+      "title": "Typography in Context",
+      "level": "advanced",
+      "summary": "Type across screens, print and display sizes.",
+      "status": "planned",
+      "plannedFor": "After the MVP",
+      "lessons": [
+        {
+          "slug": "responsive-typography",
+          "title": "Responsive Typography",
+          "plannedFor": "After the MVP"
+        },
+        {
+          "slug": "screen-and-print",
+          "title": "Typography for Screen and Print",
+          "plannedFor": "After the MVP"
+        },
+        {
+          "slug": "display-typography-and-lettering",
+          "title": "Display Typography and Lettering",
+          "plannedFor": "After the MVP"
+        }
+      ]
+    }
+  ]
+}

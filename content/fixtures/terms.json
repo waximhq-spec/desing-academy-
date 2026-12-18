@@ -1,0 +1,26 @@
+[
+  {
+    "id": "lesson-section",
+    "term": "Lesson section",
+    "short": "One of the nine fixed parts of every lesson, each with a single teaching job.",
+    "definition": "A lesson section is one of the nine parts every Design Academy lesson contains, always in the same order: concept, explanation, examples, in practice, common mistakes, try it, exercise, check your understanding and key takeaways.",
+    "seeAlso": ["claim-type"],
+    "introducedIn": "academy.fixtures.how-a-lesson-is-built"
+  },
+  {
+    "id": "claim-type",
+    "term": "Claim type",
+    "short": "A label saying how certain a design statement is: principle, convention or preference.",
+    "definition": "Every design statement in a lesson is labelled. A principle is well established and broadly evidenced; a convention is an industry norm that depends on context; a preference is taste or one school of thought.",
+    "seeAlso": ["lesson-section", "specimen"],
+    "introducedIn": "academy.fixtures.how-a-lesson-is-built"
+  },
+  {
+    "id": "specimen",
+    "term": "Specimen",
+    "short": "An original, drawn example that shows a concept rather than describing it.",
+    "definition": "A specimen is an original figure built for a lesson, set in the school’s own fonts and tokens. Specimens show; the text around them explains.",
+    "seeAlso": ["claim-type"],
+    "introducedIn": "academy.fixtures.how-a-lesson-is-built"
+  }
+]

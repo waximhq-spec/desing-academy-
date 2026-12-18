@@ -1,0 +1,178 @@
+[
+  {
+    "id": "typography",
+    "number": 1,
+    "title": "Typography",
+    "summary": "How letterforms are built, chosen, sized and set, and why those decisions control readability, hierarchy and voice.",
+    "status": "active",
+    "topics": [
+      "Typeface anatomy",
+      "Typeface classifications",
+      "Font families and weights",
+      "Kerning, tracking and letter spacing",
+      "Leading and line height",
+      "Font pairing",
+      "Typographic hierarchy",
+      "Optical alignment",
+      "Readability and legibility",
+      "Responsive typography"
+    ]
+  },
+  {
+    "id": "spacing-and-grids",
+    "number": 2,
+    "title": "Spacing and grid systems",
+    "summary": "The measured structures behind consistent layouts: spacing scales, margins, baselines and column grids.",
+    "status": "outline",
+    "topics": [
+      "4-point and 8-point systems",
+      "Spacing scales and tokens",
+      "Margins and padding",
+      "Negative space",
+      "Baseline grids",
+      "Column grids",
+      "Modular grids",
+      "Gutters",
+      "Consistent spacing",
+      "Optical spacing corrections"
+    ]
+  },
+  {
+    "id": "layout-and-composition",
+    "number": 3,
+    "title": "Layout and composition",
+    "summary": "How elements are arranged so a page reads in the intended order and feels balanced.",
+    "status": "outline",
+    "topics": [
+      "Alignment",
+      "Balance",
+      "Proportion",
+      "Visual weight",
+      "Visual flow",
+      "Rule of thirds",
+      "Golden ratio",
+      "Symmetry and asymmetry",
+      "Gestalt principles",
+      "Composition techniques"
+    ]
+  },
+  {
+    "id": "colour-theory",
+    "number": 4,
+    "title": "Colour theory",
+    "summary": "How colour is described, combined and tested, and how it carries meaning and accessibility.",
+    "status": "outline",
+    "topics": [
+      "Hue, saturation and value",
+      "RGB, CMYK, HSL and HEX",
+      "Colour relationships",
+      "Complementary and analogous palettes",
+      "Contrast and accessibility",
+      "Colour systems",
+      "Brand colour strategy"
+    ]
+  },
+  {
+    "id": "design-principles",
+    "number": 5,
+    "title": "Design principles",
+    "summary": "The underlying relationships, such as contrast, hierarchy and repetition, that make any design hold together.",
+    "status": "outline",
+    "topics": [
+      "Contrast",
+      "Hierarchy",
+      "Repetition",
+      "Proximity",
+      "Alignment",
+      "Unity",
+      "Rhythm",
+      "Emphasis",
+      "Simplicity",
+      "Consistency"
+    ]
+  },
+  {
+    "id": "branding-and-identity",
+    "number": 6,
+    "title": "Branding and visual identity",
+    "summary": "Building a visual identity from strategy, and keeping it consistent across every application.",
+    "status": "outline",
+    "topics": [
+      "Brand strategy",
+      "Logo design",
+      "Typography systems",
+      "Colour systems",
+      "Visual language",
+      "Brand guidelines",
+      "Identity applications",
+      "Brand consistency"
+    ]
+  },
+  {
+    "id": "professional-graphic-design",
+    "number": 7,
+    "title": "Professional graphic design",
+    "summary": "Applying the fundamentals to real formats, from posters and editorial to print production.",
+    "status": "outline",
+    "topics": [
+      "Poster design",
+      "Editorial design",
+      "Brochures",
+      "Flyers",
+      "Advertising",
+      "Social media design",
+      "Print production",
+      "Image selection and manipulation"
+    ]
+  },
+  {
+    "id": "ui-and-digital",
+    "number": 8,
+    "title": "UI and digital design",
+    "summary": "Designing interfaces: type, grids, tokens, components, responsiveness and accessibility on screen.",
+    "status": "outline",
+    "topics": [
+      "Interface typography",
+      "8-point UI grids",
+      "Design tokens",
+      "Components and variants",
+      "Responsive design",
+      "Design systems",
+      "Accessibility"
+    ]
+  },
+  {
+    "id": "photography-and-art-direction",
+    "number": 9,
+    "title": "Photography and art direction",
+    "summary": "Reading and directing images: composition, light, lens and the stories pictures tell.",
+    "status": "outline",
+    "topics": [
+      "Composition",
+      "Lighting",
+      "Perspective",
+      "Focal length",
+      "Depth of field",
+      "Visual storytelling",
+      "Moodboards",
+      "Creative direction"
+    ]
+  },
+  {
+    "id": "design-thinking",
+    "number": 10,
+    "title": "Professional design thinking",
+    "summary": "How professionals work: from brief and research to concept, rationale, critique and presentation.",
+    "status": "outline",
+    "topics": [
+      "Understanding briefs",
+      "Research",
+      "Concept development",
+      "Design rationale",
+      "Iteration",
+      "Critique",
+      "Client presentation",
+      "Portfolio development"
+    ]
+  }
+]

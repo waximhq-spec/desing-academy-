@@ -1,0 +1,38 @@
+[
+  {
+    "id": "typo.vocabulary.typeface-font",
+    "subject": "typography",
+    "name": "Typeface, font and family",
+    "description": "Distinguish a typeface (the design), a font (a specific delivery of it) and a family, and use each term correctly in a specification."
+  },
+  {
+    "id": "typo.vocabulary.character-glyph",
+    "subject": "typography",
+    "name": "Characters and glyphs",
+    "description": "Distinguish abstract characters from the glyphs that draw them, including ligatures and alternates."
+  },
+  {
+    "id": "typo.measurement.print-units",
+    "subject": "typography",
+    "name": "Print units",
+    "description": "Use points and picas, and convert between them and inches or millimetres."
+  },
+  {
+    "id": "typo.measurement.em-en",
+    "subject": "typography",
+    "name": "The em and the en",
+    "description": "Explain the em and en as units relative to type size, and use em and en dashes correctly."
+  },
+  {
+    "id": "typo.measurement.screen-units",
+    "subject": "typography",
+    "name": "Screen units",
+    "description": "Convert between points and CSS pixels, and choose between absolute and relative units on screen."
+  },
+  {
+    "id": "typo.measurement.body-size",
+    "subject": "typography",
+    "name": "Type size and the body",
+    "description": "Explain that type size measures the body (em square), and predict why typefaces at the same size look different sizes."
+  }
+]

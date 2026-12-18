@@ -1,0 +1,195 @@
+@import "tailwindcss";
+@import "../design-system/tokens.css";
+
+/* ------------------------------------------------------------------
+ * State variants: each covers the real interaction AND a forced
+ * `data-state` so /system can display every state side by side.
+ * ------------------------------------------------------------------ */
+@custom-variant is-hover (&:where(:hover, [data-state~="hover"]));
+@custom-variant is-focus (&:where(:focus-visible, [data-state~="focus"]));
+@custom-variant is-active (&:where(:active, [data-state~="active"]));
+
+/* ------------------------------------------------------------------
+ * Layout utilities built from grid tokens
+ * ------------------------------------------------------------------ */
+@utility page-container {
+  width: 100%;
+  max-width: calc(var(--container-page) + 2 * var(--grid-margin));
+  margin-inline: auto;
+  padding-inline: var(--grid-margin);
+}
+
+@utility page-grid {
+  display: grid;
+  grid-template-columns: repeat(var(--grid-columns), minmax(0, 1fr));
+  column-gap: var(--grid-gutter);
+}
+
+@utility hairline {
+  border-color: var(--color-rule);
+  border-width: 0;
+  border-block-start-width: var(--line-hairline);
+  border-style: solid;
+}
+
+@utility transition-quiet {
+  transition-property: color, background-color, border-color, text-decoration-color, opacity, transform;
+  transition-duration: var(--duration-fast);
+  transition-timing-function: var(--ease-standard);
+}
+
+@utility visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ------------------------------------------------------------------
+ * Base: the page itself
+ * ------------------------------------------------------------------ */
+@layer base {
+  html {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 100%;
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+    font-kerning: normal;
+    font-optical-sizing: auto;
+    scroll-padding-block-start: var(--spacing-16);
+  }
+
+  body {
+    font-size: var(--text-base);
+    line-height: var(--text-base--line-height);
+    min-height: 100dvh;
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background-color: var(--color-ink);
+    color: var(--color-paper);
+  }
+
+  :focus-visible {
+    outline: var(--line-strong) solid var(--color-accent);
+    outline-offset: var(--line-strong);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  code,
+  kbd,
+  samp {
+    font-family: var(--font-mono);
+    font-size: 0.875em;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* ------------------------------------------------------------------
+ * Range slider: a 2px track with an accent fill and a square thumb.
+ * Native input underneath, so keyboard and screen readers work.
+ * ------------------------------------------------------------------ */
+@layer components {
+  .da-range {
+    --track: var(--color-rule-strong);
+    appearance: none;
+    width: 100%;
+    height: var(--spacing-6);
+    background: transparent;
+    cursor: pointer;
+  }
+  .da-range::-webkit-slider-runnable-track {
+    height: var(--line-strong);
+    background: linear-gradient(to right, var(--color-accent) var(--fill, 0%), var(--track) var(--fill, 0%));
+  }
+  .da-range::-moz-range-track {
+    height: var(--line-strong);
+    background: var(--track);
+  }
+  .da-range::-moz-range-progress {
+    height: var(--line-strong);
+    background: var(--color-accent);
+  }
+  .da-range::-webkit-slider-thumb {
+    appearance: none;
+    width: var(--spacing-4);
+    height: var(--spacing-4);
+    margin-top: calc((var(--line-strong) - var(--spacing-4)) / 2);
+    background: var(--color-ink);
+    border: 0;
+    border-radius: var(--radius-none);
+    transition: transform var(--duration-fast) var(--ease-standard);
+  }
+  .da-range::-moz-range-thumb {
+    width: var(--spacing-4);
+    height: var(--spacing-4);
+    background: var(--color-ink);
+    border: 0;
+    border-radius: var(--radius-none);
+  }
+  .da-range:hover::-webkit-slider-thumb,
+  .da-range[data-state~="hover"]::-webkit-slider-thumb {
+    transform: scale(1.25);
+  }
+  .da-range:focus-visible,
+  .da-range[data-state~="focus"] {
+    outline: var(--line-strong) solid var(--color-accent);
+    outline-offset: var(--spacing-1);
+  }
+  .da-range:disabled {
+    --track: var(--color-rule);
+    cursor: not-allowed;
+  }
+  .da-range:disabled::-webkit-slider-thumb {
+    background: var(--color-rule-strong);
+  }
+  .da-range:disabled::-moz-range-thumb {
+    background: var(--color-rule-strong);
+  }
+}
+
+/* "Show the system": the 4px baseline, drawn over the whole document. */
+@utility baseline-grid {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    color-mix(in srgb, var(--color-accent) 28%, transparent) 0 var(--spacing-px),
+    transparent var(--spacing-px) var(--baseline)
+  );
+}
+
+/* Motion specimen on /system: a square that travels the full track. */
+@utility transition-inset {
+  transition-property: inset-inline-start;
+  transition-timing-function: var(--ease-standard);
+}
+@utility motion-demo-end {
+  inset-inline-start: calc(100% - var(--spacing-4));
+}

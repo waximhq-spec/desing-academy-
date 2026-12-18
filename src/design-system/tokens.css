@@ -1,0 +1,201 @@
+/*
+ * DESIGN ACADEMY — Printed Page design tokens
+ * ------------------------------------------------------------------
+ * The single source of truth for every visual value in the app.
+ * Tailwind's own defaults are wiped (`--*: initial`), so only the
+ * tokens below exist as utilities. Mirrored, typed, in tokens.ts
+ * (a unit test keeps the two files in sync).
+ *
+ * Raw colour and size values are allowed ONLY in this file and
+ * tokens.ts. scripts/check-tokens.ts enforces that.
+ */
+
+@theme {
+  --*: initial;
+
+  /* Colour — paper and ink, one signal accent (see DESIGN_SYSTEM.md §3) */
+  --color-paper: #f6f4ef;
+  --color-paper-raised: #ffffff;
+  --color-ink: #151515;
+  --color-ink-muted: #5c5a55;
+  --color-rule: #d9d5cc;
+  --color-rule-strong: #86817a;
+  --color-accent: #c13f24;
+  --color-on-accent: #ffffff;
+  --color-positive: #3f6b4a;
+  --color-caution: #8a6416;
+  --color-critical: #a32b23;
+  --color-transparent: transparent;
+  --color-current: currentColor;
+
+  /* Typefaces (variables set by next/font/local in fonts.ts) */
+  --font-serif: var(--font-newsreader), "Iowan Old Style", Georgia, serif;
+  --font-sans: var(--font-instrument-sans), "Helvetica Neue", Arial, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, Menlo, monospace;
+
+  /* Type scale — size / line height pairs, all line heights on the 4px baseline.
+     Values change by breakpoint (see :root below), not by fluid vw maths,
+     so every line height stays a multiple of 4px. */
+  --text-xs: 0.75rem;
+  --text-xs--line-height: 1rem;
+  --text-sm: 0.875rem;
+  --text-sm--line-height: 1.25rem;
+  --text-base: var(--fs-base);
+  --text-base--line-height: var(--lh-base);
+  --text-lg: var(--fs-lg);
+  --text-lg--line-height: var(--lh-lg);
+  --text-xl: var(--fs-xl);
+  --text-xl--line-height: var(--lh-xl);
+  --text-2xl: var(--fs-2xl);
+  --text-2xl--line-height: var(--lh-2xl);
+  --text-3xl: var(--fs-3xl);
+  --text-3xl--line-height: var(--lh-3xl);
+  --text-4xl: var(--fs-4xl);
+  --text-4xl--line-height: var(--lh-4xl);
+  --text-display: var(--fs-display);
+  --text-display--line-height: var(--lh-display);
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --tracking-display: -0.02em;
+  --tracking-heading: -0.01em;
+  --tracking-normal: 0em;
+
+  /* Spacing — 4px base, 8px rhythm. Only these steps exist. */
+  --spacing-0: 0px;
+  --spacing-px: 1px;
+  --spacing-1: 0.25rem; /*   4 */
+  --spacing-2: 0.5rem; /*    8 */
+  --spacing-3: 0.75rem; /*  12 */
+  --spacing-4: 1rem; /*     16 */
+  --spacing-6: 1.5rem; /*   24 */
+  --spacing-8: 2rem; /*     32 */
+  --spacing-12: 3rem; /*    48 */
+  --spacing-16: 4rem; /*    64 */
+  --spacing-24: 6rem; /*    96 */
+  --spacing-32: 8rem; /*   128 */
+
+  /* Widths */
+  --container-measure: 36rem; /* body text measure: 60–72 characters (verified by test) */
+  --container-page: 84rem; /*   1344 — widest content */
+  --container-tip: 18rem; /*     288 — inline definitions; fits a 360px screen */
+
+  /* Breakpoints */
+  --breakpoint-md: 48rem; /*  768 tablet  */
+  --breakpoint-lg: 64rem; /* 1024 desktop */
+  --breakpoint-xl: 90rem; /* 1440 wide    */
+
+  /* Shape */
+  --radius-none: 0px;
+  --radius-sm: 2px;
+
+  /* Elevation — floating layers only (dialog, toast). Content never casts shadows. */
+  --shadow-float: 0 12px 32px rgb(21 21 21 / 0.14), 0 1px 2px rgb(21 21 21 / 0.08);
+
+  /* Motion */
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --animate-pulse: pulse 1.6s var(--ease-standard) infinite;
+
+  @keyframes pulse {
+    50% {
+      opacity: 0.45;
+    }
+  }
+}
+
+/* Responsive values behind the tokens above, plus non-utility tokens. */
+:root {
+  /* type: mobile */
+  --fs-base: 1rem; /* 16 */
+  --lh-base: 1.5rem; /* 24 */
+  --fs-lg: 1.125rem; /* 18 */
+  --lh-lg: 1.75rem; /* 28 */
+  --fs-xl: 1.25rem; /* 20 */
+  --lh-xl: 1.5rem; /* 24 */
+  --fs-2xl: 1.5rem; /* 24 */
+  --lh-2xl: 1.75rem; /* 28 */
+  --fs-3xl: 1.75rem; /* 28 */
+  --lh-3xl: 2rem; /* 32 */
+  --fs-4xl: 2rem; /* 32 */
+  --lh-4xl: 2.25rem; /* 36 */
+  --fs-display: 2.5rem; /* 40 */
+  --lh-display: 2.75rem; /* 44 */
+
+  /* grid: mobile */
+  --grid-columns: 4;
+  --grid-gutter: 1rem; /* 16 */
+  --grid-margin: 1rem; /* 16 */
+
+  /* baseline */
+  --baseline: 0.25rem; /* 4 */
+
+  /* motion */
+  --duration-fast: 150ms;
+  --duration-base: 200ms;
+  --duration-slow: 250ms;
+
+  /* layers */
+  --z-header: 10;
+  --z-overlay: 40;
+  --z-toast: 50;
+
+  /* line widths */
+  --line-hairline: 1px;
+  --line-strong: 2px;
+}
+
+@media (min-width: 48rem) {
+  :root {
+    --fs-display: 3.0625rem; /* 49 */
+    --lh-display: 3.25rem; /* 52 */
+    --fs-4xl: 2.4375rem; /* 39 */
+    --lh-4xl: 2.75rem; /* 44 */
+    --fs-3xl: 1.9375rem; /* 31 */
+    --lh-3xl: 2.25rem; /* 36 */
+    --fs-2xl: 1.5625rem; /* 25 */
+    --lh-2xl: 2rem; /* 32 */
+    --grid-columns: 8;
+    --grid-gutter: 1.25rem; /* 20 */
+    --grid-margin: 2rem; /* 32 */
+  }
+}
+
+@media (min-width: 64rem) {
+  :root {
+    --fs-base: 1.0625rem; /* 17 */
+    --lh-base: 1.75rem; /* 28 */
+    --fs-lg: 1.25rem; /* 20 */
+    --lh-lg: 1.75rem; /* 28 */
+    --fs-xl: 1.5625rem; /* 25 */
+    --lh-xl: 1.75rem; /* 28 */
+    --fs-2xl: 1.9375rem; /* 31 */
+    --lh-2xl: 2.25rem; /* 36 */
+    --fs-3xl: 2.4375rem; /* 39 */
+    --lh-3xl: 2.75rem; /* 44 */
+    --fs-4xl: 3.0625rem; /* 49 */
+    --lh-4xl: 3.5rem; /* 56 */
+    --fs-display: 3.8125rem; /* 61 */
+    --lh-display: 4rem; /* 64 */
+    --grid-columns: 12;
+    --grid-gutter: 1.5rem; /* 24 */
+    --grid-margin: 3rem; /* 48 */
+  }
+}
+
+@media (min-width: 90rem) {
+  :root {
+    --fs-display: 5rem; /* 80 */
+    --lh-display: 5.25rem; /* 84 */
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0ms;
+    --duration-base: 0ms;
+    --duration-slow: 0ms;
+  }
+}
